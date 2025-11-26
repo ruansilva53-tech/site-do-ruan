@@ -1,0 +1,175 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif;
+}
+
+body {
+    background: #0c0c0c;
+    color: white;
+}
+
+/* ----- HEADER ----- */
+header {
+    background: linear-gradient(90deg, #111, #d50000);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #ff0000;
+}
+
+header .logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3b3b;
+}
+
+/* ----- HERO ----- */
+.hero {
+    height: 70vh;
+    background: url('https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0324%2Fr1309338_1296x729_16%2D9.jpg') no-repeat center/cover;
+    position: relative;
+    border-bottom: 5px solid red;
+}
+
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    text-shadow: 0 0 15px black;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* ----- SEÇÕES ----- */
+.section-title {
+    font-size: 32px;
+    text-transform: uppercase;
+    border-left: 6px solid red;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+/* ----- CARDS DE EQUIPES ----- */
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 25px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    background-size: cover;
+    background-position: center;
+    text-shadow: 0 0 5px black;
+    border-left: 5px solid red;
+}
+
+.redbull { background: url("https://i.imgur.com/tHJSjSq.jpeg") center/cover; }
+.mercedes { background: url("https://i.imgur.com/WmgKId7.jpeg") center/cover; }
+.ferrari { background: url("https://i.imgur.com/6KYB8tw.jpeg") center/cover; }
+
+/* ----- PILOTOS ----- */
+.lista-pilotos li {
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+/* ----- CALENDÁRIO ----- */
+.btn {
+    padding: 12px 20px;
+    font-size: 18px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: darkred;
+}
+
+#lista-corridas li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.esconder {
+    display: none;
+}
+
+/* ----- FOOTER ----- */
+footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+    border-top: 3px solid red;
+}
+/* Seção pilotos por equipe */
+#pilotos-equipes {
+  padding: 40px;
+}
+
+#pilotos-equipes .team-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+#pilotos-equipes .team {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #d50000;
+}
+
+#pilotos-equipes .team h3 {
+  color: #ff3b3b;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+#pilotos-equipes .team ul {
+  list-style: none;
+}
+
+#pilotos-equipes .team ul li {
+  margin: 8px 0;
+  font-size: 18px;
+  color: #f0f0f0;
+}
